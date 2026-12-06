@@ -165,10 +165,7 @@ export default function About() {
               <span className="eyebrow">Philosophy</span>
               <h2>How I build</h2>
               <p>
-                AI is part of my workflow for learning, research, and speeding up
-                development. I stay involved in the decisions and make sure I
-                understand the solutions I build. I am always learning, shipping,
-                and open to collaboration.
+                I use AI as a development companion for learning, research, and coding. It helps me move faster, while I ensure every decision, implementation, and solution is fully understood and intentionally built.
               </p>
             </div>
           </div>

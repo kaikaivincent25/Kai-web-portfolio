@@ -89,10 +89,10 @@ export default function Home() {
             </span>
             <h1 className="hero-title">
               {profile?.name || "Vincent"} — Junior Software Developer
-              <span className="hero-title-accent">Building useful web and mobile apps.</span>
+              <span className="hero-title-accent">Building useful website and Web applications.</span>
             </h1>
             <p className="hero-tagline">
-              I build practical web and mobile products with React, React Native, FastAPI, and PostgreSQL. I enjoy turning ideas into useful, user-focused software and stay hands-on with every solution I create.
+              I build practical web and mobile products with React, FastAPI, and PostgreSQL. I enjoy turning ideas into useful, user-focused software and stay hands-on with every solution I create.
             </p>
             <div className="hero-actions">
               <Link to="/projects" className="btn btn-primary">

@@ -14,7 +14,7 @@ export default function IntroCard({ availability = "Open to collaborate", tone =
       </header>
 
       <p className="intro-card-body">
-        I craft resilient, full-stack systems from database to screen. Driven by clean architecture, I build interfaces that feel intentional rather than templated.
+       I craft scalable full-stack systems from database to browser, blending strong engineering principles with purposeful design. The result is software that is reliable, maintainable, and distinctly user-focused.
       </p>
 
       <footer className="intro-card-footer">
