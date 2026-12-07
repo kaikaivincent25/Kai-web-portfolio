@@ -65,7 +65,7 @@ export default function App() {
         main-content wrapper ensures the footer is pushed to the bottom 
         even if a page has very little content.
       */}
-      <main className="main-content" style={{ flex: "1 0 auto", minHeight: "100vh" }}>
+      <main className="main-content">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />

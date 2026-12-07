@@ -128,7 +128,7 @@ export default function Home() {
 
           {projects.length === 0 ? (
             <div className="empty-state reveal-up delay-100">
-              <p>No featured projects yet — check back soon.</p>
+              <p>Featured work is being curated. Explore the full project archive to see what I’m building.</p>
             </div>
           ) : (
             <div className="project-grid">
@@ -153,7 +153,7 @@ export default function Home() {
           </div>
 
           {skillGroups.length === 0 ? (
-            <p className="section-note reveal-up">Stack details coming soon.</p>
+            <p className="section-note reveal-up">The toolkit will appear here as the portfolio grows.</p>
           ) : (
             <div className="stack-columns">
               {skillGroups.map((group, index) => (

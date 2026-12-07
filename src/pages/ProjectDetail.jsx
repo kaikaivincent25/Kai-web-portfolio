@@ -73,8 +73,8 @@ export default function ProjectDetail() {
               Loading project details…
             </p>
           )}
-          {status === "not_found" && <p>Couldn't find that project.</p>}
-          {status === "error" && <p>Something went wrong loading this project. Try again shortly.</p>}
+          {status === "not_found" && <p>This project has moved or is no longer public.</p>}
+          {status === "error" && <p>The project story is taking a moment to load. Please try again shortly.</p>}
           
           {status !== "loading" && (
             <Link to="/projects" className="btn btn-ghost-light state-back-btn">

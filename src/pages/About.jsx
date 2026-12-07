@@ -120,7 +120,7 @@ export default function About() {
               <h1>Hi, I'm {profile?.name ? profile.name.split(" ")[0] : "Vincent"}</h1>
               <p className="about-intro">
                 {profile?.bio ||
-                  "I'm a full-stack software developer focused on modern website and web application development. I enjoy turning ideas and problems into practical solutions, user-focused software with React, FastAPI, PostgreSQL, and CSS, while growing across frontend and backend development."}
+                  "I’m a full-stack software developer who turns thoughtful ideas into practical, user-focused web and mobile products with React, FastAPI, and PostgreSQL."}
               </p>
               {resumeUrl && (
                 <a

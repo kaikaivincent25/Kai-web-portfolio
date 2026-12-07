@@ -200,6 +200,67 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
+/* Content-led page rhythm: sections grow with their data instead of reserving
+   large empty viewport-sized blocks. Keep the hero expressive, then let the
+   project, toolkit, and contact content determine the page height. */
+.main-content { flex: 1 0 auto; min-height: 0; }
+.home-section:not(.hero),
+.about-section,
+.project-section,
+.contact-body { padding-block: clamp(2.75rem, 5vw, 4.75rem); }
+
+.home-page .hero {
+  min-height: 0;
+  padding-top: calc(var(--nav-height) + clamp(2.5rem, 6vw, 5rem));
+  padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
+}
+.hero-visual { min-height: 0; }
+.home-page .cta-band,
+.about-cta,
+.project-cta { padding-block: clamp(3.25rem, 6vw, 5rem); }
+
+.projects-page {
+  padding-top: calc(var(--nav-height) + clamp(2.5rem, 5vw, 4rem));
+  padding-bottom: clamp(3.5rem, 6vw, 5rem);
+}
+.projects-header { padding-bottom: clamp(1.25rem, 3vw, 2rem); }
+.projects-page .stack-filter { margin-block: 1.35rem 1.75rem; }
+.projects-page .empty-state { min-height: 0; padding: 2rem 1.5rem; }
+
+.about-hero {
+  min-height: 0;
+  padding-top: calc(var(--nav-height) + clamp(2.75rem, 6vw, 4.5rem));
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+.about-facts { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.about-fact-card { min-height: 0; }
+.about-toolbox { padding-top: clamp(2.75rem, 5vw, 4.5rem); }
+
+.contact-hero {
+  padding-top: calc(var(--nav-height) + clamp(2.75rem, 6vw, 4.5rem));
+  padding-bottom: clamp(2.75rem, 5vw, 4rem);
+}
+.contact-grid { gap: clamp(1.5rem, 4vw, 3.5rem); }
+.contact-success { min-height: 0; }
+
+.project-hero {
+  padding-top: calc(var(--nav-height) + clamp(2rem, 4vw, 3.5rem));
+  padding-bottom: clamp(6.5rem, 12vw, 9rem);
+}
+.project-hero .back-link { margin-bottom: clamp(1.75rem, 4vw, 3rem); }
+.project-state-page { min-height: min(560px, 65svh); padding-block: 3rem; }
+.project-cover-section { margin-top: clamp(-6rem, -9vw, -4rem); }
+.project-body { padding-top: clamp(3rem, 5vw, 4.5rem); padding-bottom: clamp(3rem, 5vw, 4.5rem); }
+.project-gallery-section { padding-top: clamp(3rem, 5vw, 4.5rem); }
+
+@media (max-width: 640px) {
+  .home-page .hero { padding-top: calc(var(--nav-height) + 2rem); padding-bottom: 3.5rem; }
+  .home-section:not(.hero), .about-section, .project-section, .contact-body { padding-block: 2.75rem; }
+  .about-hero, .contact-hero { padding-top: calc(var(--nav-height) + 2.25rem); }
+  .project-hero { padding-bottom: 7rem; }
+  .project-state-page { min-height: 50svh; }
+}
+
 /* Final contrast guard: page styles contain legacy color tokens, so keep their
    text mapped to the active theme instead of allowing low-contrast fallbacks. */
 :root {

@@ -82,8 +82,8 @@ export default function Projects() {
         <div className="empty-state">
           <p>
             {projects.length === 0
-              ? "No projects published yet — add one in the admin to see it here."
-              : "No projects match that filter yet."}
+              ? "The project archive is taking shape. New work will appear here soon."
+              : "Nothing in the archive uses that tool yet. Try another filter or view all projects."}
           </p>
         </div>
       ) : (
