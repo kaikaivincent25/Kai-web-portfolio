@@ -40,6 +40,50 @@
   .project-card-preview-link, .project-card-media, .project-card-preview, .project-card-image, .project-card-fallback { min-height: 190px; }
 }
 
+/* Compact project cards: the content and actions stay visible without making
+   every project add a long vertical stretch to the page. */
+.project-card {
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(30, 36, 32, 0.05);
+}
+.project-card:hover { box-shadow: 0 12px 26px rgba(30, 36, 32, 0.09); }
+.project-card-preview-link,
+.project-card-media,
+.project-card-preview,
+.project-card-image,
+.project-card-fallback { min-height: 145px; }
+.project-card-body { padding: 1rem; }
+.project-card-title { font-size: 1.1rem; }
+.project-card-summary {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.project-card-tags { gap: 0.3rem; margin-bottom: 0.9rem; }
+.project-tag-pill { padding: 0.25rem 0.5rem; font-size: 0.62rem; }
+.project-card-actions { gap: 0.45rem; margin-top: auto; }
+.project-card-actions a {
+  padding: 0.42rem 0.6rem;
+  border: 1px solid #e4e0d7;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: #faf9f5;
+}
+.project-card-actions a:hover { border-color: #bd9a70; background: #f5f1e9; }
+
+@media (max-width: 760px) {
+  .project-card-preview-link,
+  .project-card-media,
+  .project-card-preview,
+  .project-card-image,
+  .project-card-fallback { min-height: 125px; }
+}
+
 /* Quiet, image-led project cards */
 .project-card {
   display: flex;
@@ -150,4 +194,47 @@
   .project-card-fallback {
     min-height: 185px;
   }
+}
+
+/* Final compact sizing overrides the legacy card treatment above. */
+.project-card {
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(30, 36, 32, 0.05);
+}
+.project-card:hover { box-shadow: 0 12px 26px rgba(30, 36, 32, 0.09); }
+.project-card-preview-link,
+.project-card-media,
+.project-card-preview,
+.project-card-image,
+.project-card-fallback { min-height: 145px; }
+.project-card-body { padding: 1rem; }
+.project-card-title { font-size: 1.1rem; }
+.project-card-summary {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.project-card-tags { gap: 0.3rem; margin-bottom: 0.9rem; }
+.project-tag-pill { padding: 0.25rem 0.5rem; font-size: 0.62rem; }
+.project-card-actions { gap: 0.45rem; margin-top: auto; }
+.project-card-actions a {
+  padding: 0.42rem 0.6rem;
+  border: 1px solid #e4e0d7;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: #faf9f5;
+}
+.project-card-actions a:hover { border-color: #bd9a70; background: #f5f1e9; }
+
+@media (max-width: 760px) {
+  .project-card-preview-link,
+  .project-card-media,
+  .project-card-preview,
+  .project-card-image,
+  .project-card-fallback { min-height: 125px; }
 }
