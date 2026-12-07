@@ -199,3 +199,96 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* Final contrast guard: page styles contain legacy color tokens, so keep their
+   text mapped to the active theme instead of allowing low-contrast fallbacks. */
+:root {
+  --text-strong: var(--color-ink);
+  --text-body: var(--color-text);
+  --text-muted: var(--color-text-soft);
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: var(--color-text);
+  --color-text-inverse: var(--color-on-dark);
+  --color-blue: var(--color-brand);
+  --color-blue-dark: var(--color-brand-strong);
+  --color-border: var(--color-line);
+  --text-on-dark: var(--color-on-dark);
+}
+
+.home-section.theme-light,
+.project-detail-page .theme-light,
+.contact-body,
+.projects-page { color: var(--color-text) !important; }
+
+.home-section.theme-light h1,
+.home-section.theme-light h2,
+.home-section.theme-light h3,
+.project-detail-page .theme-light h1,
+.project-detail-page .theme-light h2,
+.projects-page h1,
+.projects-page h2,
+.projects-page h3,
+.contact-body h1,
+.contact-body h2,
+.contact-body h3 { color: var(--color-ink) !important; }
+
+.section-note,
+.empty-state,
+.project-card-summary,
+.project-card-live-link,
+.response-note,
+.social-link-item { color: var(--color-text) !important; }
+
+.project-card-title a,
+.stack-column-label,
+.stack-item,
+.stack-item-name,
+.form-label,
+.form-input,
+.contact-success p { color: var(--color-ink) !important; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-strong: var(--color-ink);
+    --text-body: var(--color-text);
+    --text-muted: var(--color-text-soft);
+    --color-text-primary: var(--color-ink);
+    --color-text-secondary: var(--color-text);
+    --color-text-inverse: var(--color-on-dark);
+    --color-border: var(--color-line);
+  }
+
+  .home-section.theme-light,
+  .project-detail-page .theme-light,
+  .contact-body,
+  .projects-page { color: var(--color-text) !important; }
+
+  .project-tag-pill,
+  .tag-pill,
+  .chip,
+  .intent-chip,
+  .stack-item-level,
+  .section-note,
+  .empty-state,
+  .response-note,
+  .social-link-item { color: var(--color-text) !important; }
+
+  .project-card-title a,
+  .stack-column-label,
+  .stack-item,
+  .stack-item-name,
+  .projects-page h1,
+  .projects-page h2,
+  .projects-page h3,
+  .project-detail-page .theme-light h1,
+  .project-detail-page .theme-light h2,
+  .contact-body h1,
+  .contact-body h2,
+  .contact-body h3,
+  .form-label,
+  .form-input,
+  .contact-success p { color: var(--color-ink) !important; }
+
+  .form-input::placeholder { color: var(--color-text-soft) !important; opacity: 1; }
+  .chip-active, .chip-active:hover, .intent-chip.active { color: #fff !important; }
+}
