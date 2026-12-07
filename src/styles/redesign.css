@@ -173,3 +173,61 @@ h1, h2, h3, h4 { color: var(--ink); font-weight: 600; }
   .philosophy-content { grid-template-columns: 1fr; }
   .contact-main { padding: 1.2rem; }
 }
+
+/* Professional theme refinement: midnight navy + porcelain + cobalt. */
+:root {
+  --ink: #101c2d;
+  --ink-soft: #1b2d44;
+  --paper: #f3f6f9;
+  --paper-bright: #ffffff;
+  --line: #d8e0e8;
+  --muted: #647385;
+  --clay: #2f6fed;
+  --clay-deep: #1e4fb8;
+  --sage: #7d98b4;
+}
+
+body { background: var(--paper); }
+.navbar { background: rgba(243,246,249,.9); border-bottom-color: rgba(16,28,45,.1); }
+.brand-period, .brand-initial, .eyebrow, .section-kicker { color: var(--clay); }
+.nav-link { color: #6d7d8f; }
+.nav-link.active::after { background: var(--clay); }
+.navbar .nav-cta { background: var(--ink); }
+.navbar .nav-cta:hover { background: var(--clay); }
+.btn-primary { background: var(--clay); box-shadow: 0 12px 24px rgba(47,111,237,.2); }
+.btn-primary:hover { background: var(--clay-deep); }
+.btn-ghost:hover { border-color: var(--clay); color: var(--clay-deep); }
+.home-page .hero,
+.about-hero,
+.project-hero,
+.contact-hero,
+.about-cta,
+.project-cta,
+.project-state-page { background: radial-gradient(circle at 78% 15%, rgba(47,111,237,.25), transparent 28%), radial-gradient(circle at 8% 90%, rgba(125,152,180,.14), transparent 30%), var(--ink) !important; }
+.hero-eyebrow { color: #dce7f5; }
+.hero-title, .about-hero h1, .project-hero h1, .contact-hero h1 { color: #f7faff; }
+.hero-title-accent { color: #8fb7ff; }
+.hero-tagline, .about-intro, .project-summary, .contact-intro { color: rgba(229,238,249,.72); }
+.hero-visual::before { border-color: rgba(112,163,255,.52); box-shadow: 0 0 0 38px rgba(112,163,255,.05), 0 0 0 76px rgba(112,163,255,.025); }
+.intro-card { color: #dce7f5; background: rgba(27,45,68,.94); border-color: rgba(183,211,246,.18); }
+.intro-card-greeting { color: #f7faff; }
+.intro-card-body { color: rgba(229,238,249,.68); }
+.availability-badge { color: #d8e9ff; background: rgba(93,148,230,.16); border-color: rgba(128,178,244,.28); }
+.home-section:not(.hero) { background: var(--paper-bright); }
+.home-section.stack-section { background: var(--paper); }
+.stack-column, .about-fact-card, .about-skills-group, .projects-header { border-top-color: var(--line); border-bottom-color: var(--line); }
+.section-heading-link, .project-card-details-link, .project-card-live-link, .direct-email-link, .social-link-item { color: var(--clay-deep); }
+.project-card { border-color: var(--line); background: var(--paper-bright); box-shadow: 0 12px 30px rgba(16,28,45,.06); }
+.project-card:hover { border-color: #a9c3e8; box-shadow: 0 22px 46px rgba(16,28,45,.13); }
+.project-card-media { background: #dce5f0; }
+.project-card-preview-hint { background: rgba(16,28,45,.82); }
+.project-tag-pill, .tag-pill, .chip, .stack-item { border-color: var(--line); }
+.project-hero .back-link { color: rgba(229,238,249,.66); }
+.project-hero .tag-pill { color: #c9ddfb; border-color: rgba(167,202,246,.28); }
+.about-philosophy, .about-toolbox, .about-journey, .project-body, .project-gallery-section, .contact-body { background: var(--paper) !important; }
+.about-fact-icon, .about-fact-label, .journey-label { color: var(--clay); }
+.contact-main, .aside-card { background: var(--paper-bright); border-color: var(--line); box-shadow: 0 18px 40px rgba(16,28,45,.07); }
+.form-input { background: #f8fafc; border-color: var(--line); }
+.form-input:focus { border-color: var(--clay); box-shadow: 0 0 0 3px rgba(47,111,237,.14); }
+.intent-chip { background: #f8fafc; border-color: var(--line); }
+.intent-chip.active, .chip-active, .chip-active:hover { background: var(--ink); border-color: var(--ink); }
